@@ -106,9 +106,6 @@ typedef uint32_t u32;
   c = PLUS(c,d); b = ROTATE(XOR(b,c),  7);	\
 }
 
-static const char sigma[16] = "expand 32-byte k";
-static const char tau[16] = "expand 16-byte k";
-
 #define AXR(a,b,c,r) {a = PLUS(a,b); c = ROTATE(XOR(c,a),r);}
 
 typedef struct freestyle_ctx {
@@ -199,7 +196,7 @@ void freestyle_init_encrypt_with_pepper (
 
 bool freestyle_init_decrypt (
 		freestyle_ctx*	const x,
-	const	u8		*key,
+	const	u8*		const key,
 	const	u16		key_length_bits,
 	const	u8*		const iv,
 	const	u8		min_rounds,

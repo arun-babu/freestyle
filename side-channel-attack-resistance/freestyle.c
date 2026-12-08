@@ -110,12 +110,12 @@ static void freestyle_keysetup (
 
 	if (key_length_bits == 128) /* 256 is recommended */
 	{
-		constants = tau;
+		constants	= "expand 16-byte k";
 	}
 	else
 	{
-		key += 16;
-		constants = sigma;
+		key		+= 16;
+		constants	= "expand 32-byte k";
 	}
 
 	x->input[KEY4] = U8TO32_LITTLE(key +  0);

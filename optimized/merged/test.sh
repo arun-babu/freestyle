@@ -1,4 +1,4 @@
-CC="clang -Ofast -Wall -Wextra -march=native -pedantic "
+CC="clang -O3 -ffast-math -Wall -Wextra -march=native -pedantic "
 
 rm -rf test-functionality 2>/dev/null
 rm -rf test-timing 2>/dev/null
